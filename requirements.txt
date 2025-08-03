@@ -1,0 +1,17 @@
+fastapi[all]
+uvicorn
+httpx[http2]
+beautifulsoup4
+lxml
+tldextract
+python-multipart
+pydantic
+python-whois
+dnspython
+builtwith
+Wappalyzer
+pyOpenSSL
+fake-useragent
+playwright
+aiofiles
+requests
